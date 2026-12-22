@@ -2,5 +2,5 @@
   "name": "Replay Trainer",
   "description": "Latihan trading bar-by-bar tanpa risiko dengan grading deterministik berbasis aturan, anti-lookahead, dan checklist evaluasi.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE"]
 }

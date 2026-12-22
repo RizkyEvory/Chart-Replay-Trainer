@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Replay Trainer</string>
+    <string name="honesty_line_1">Alat latihan. Bukan sinyal, bukan nasihat keuangan.</string>
+    <string name="honesty_line_2">Data historis mungkin tertunda — ini latihan, bukan live trading.</string>
+    <string name="honesty_line_3">Skor adalah checklist berbasis aturan. Bukan probabilitas menang.</string>
+    <string name="honesty_line_4">Hasil latihan tidak menjamin hasil trading nyata.</string>
+    <string name="honesty_line_5">Risk of loss: trading forex/CFD/kripto bisa rugi seluruh modal.</string>
+    <string name="btn_understand">Saya Mengerti</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_replay">Replay</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_settings">Setelan</string>
+</resources>
